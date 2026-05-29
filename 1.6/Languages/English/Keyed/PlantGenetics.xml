@@ -8,6 +8,7 @@
     <ColumnTrait>trait</ColumnTrait>
     <ColumnAction>action</ColumnAction>
     <ColumnRemove>remove</ColumnRemove>
+    <Inspect>Inspect</Inspect>
     <ButtonBreed>Breed</ButtonBreed>
     <ButtonRename>Rename</ButtonRename>
     <ButtonRemove>Remove</ButtonRemove>
@@ -16,4 +17,14 @@
     <WarningGrowthZone>There is a growth zone for this plant.</WarningGrowthZone>
     <WarningStillExists>Plants of this type still exist.</WarningStillExists>
     <AboutToRemove>"You are about to remove {0}!"</AboutToRemove>
+    <AreYouSure>Are you sure?</AreYouSure>
+    <GeneticsFor>Genetics for</GeneticsFor>
+    <TraitLabel>Trait</TraitLabel>
+    <TraitDefName>Trait ID</TraitDefName>
+    <AssociatedProperty>Plant property</AssociatedProperty>
+    <StatMultiplier>Stat modifier</StatMultiplier>
+    <SpecialTrait>Special</SpecialTrait>
+    <AssociatedStats>Affects stats</AssociatedStats>
+    <PlantDef>Base plant</PlantDef>
+    <DefName>Internal name</DefName>
 </LanguageData>
