@@ -104,7 +104,11 @@ namespace PlantGenetics
 
             Widgets.Label(actionRect, "ColumnAction".Translate());
 
-            var removeRect = NewRect(actionRect, 10, 120);
+            var inspectRect = NewRect(actionRect, 10, 80);
+            Text.Anchor = TextAnchor.MiddleCenter;
+            Widgets.Label(inspectRect, "Inspect".Translate());
+
+            var removeRect = NewRect(inspectRect, 10, 120);
 
             Widgets.Label(removeRect, "ColumnRemove".Translate());
 
@@ -120,6 +124,7 @@ namespace PlantGenetics
                 nameRect.y += BasicHeight;
                 traitRect.y += BasicHeight;
                 actionRect.y += BasicHeight;
+                inspectRect.y += BasicHeight;
                 removeRect.y += BasicHeight;
                 infoRect.y += BasicHeight;
                 var fullRect = new Rect(baseRect.x - 4f, nameRect.y, totalWidth + 4, BasicHeight);
@@ -177,6 +182,11 @@ namespace PlantGenetics
                     {
 
                     }
+                }
+
+                if (Widgets.ButtonText(inspectRect, "Inspect".Translate()))
+                {
+                    Find.WindowStack.Add(new Dialog_InspectGenetics(clone, _pottingService.Clones));
                 }
 
                 if (Widgets.ButtonText(removeRect, "ButtonRemove".Translate()))

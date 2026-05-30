@@ -1,0 +1,16 @@
+# Build intermediates
+**/obj/
+**/bin/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+
+# VSCode (per-developer)
+.vscode/
+
+# Local MSBuild overrides (machine-specific paths, e.g. SteamWorkshopPath)
+Directory.Build.props
+Directory.Build.targets
